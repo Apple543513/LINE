@@ -5,15 +5,121 @@
 <title>我的 AI LINE 貼圖創作心得</title>
 <meta name="description" content="從第一次嘗試到完成專屬家人的 LINE 貼圖，分享大學 30+ 的學習、創作與家人的肯定。">
 <style>
-:root{color-scheme:light;--bg:#fff9f2;--paper:#fff;--ink:#342a31;--muted:#705d65;--accent:#993d58;--line:#e7d5d5;--soft:#f5e5e7}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Microsoft JhengHei",sans-serif;font-size:21px;line-height:1.9}body.dark{color-scheme:dark;--bg:#231e22;--paper:#30282e;--ink:#fff2e9;--muted:#dcc3cb;--accent:#ffb1c5;--line:#604850;--soft:#433039}a{color:inherit}button,a.pill{min-height:56px;padding:12px 20px;border:1px solid var(--line);border-radius:30px;background:var(--paper);color:var(--ink);font:inherit;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}button:hover,a.pill:hover{border-color:var(--accent);background:var(--soft)}:focus-visible{outline:3px solid var(--accent);outline-offset:5px}.skip{position:absolute;top:-100px}.skip:focus{top:5px;z-index:5;background:var(--paper)}header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}nav{max-width:1240px;margin:auto;padding:12px 24px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.brand{margin-right:auto;font-size:20px;font-weight:700;text-decoration:none}nav a:not(.brand){min-height:56px;display:flex;align-items:center;padding:0 12px}main{max-width:1240px;margin:auto;padding:0 36px}.hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:40px;min-height:650px;padding:65px 0}.eyebrow{color:var(--accent);font-size:18px;letter-spacing:.12em;font-weight:700}h1{font-size:clamp(38px,5vw,68px);line-height:1.3;letter-spacing:.02em;margin:16px 0 24px}h2{font-size:clamp(30px,4vw,44px);line-height:1.45;margin:12px 0 28px}h3{font-size:27px;line-height:1.5}blockquote{font-size:clamp(24px,3vw,32px);line-height:1.75;margin:24px 0;color:var(--accent);border-left:4px solid var(--accent);padding-left:24px}.hero-art{background:var(--soft);border-radius:48% 48% 20% 20%;padding:30px;transform:rotate(2deg)}.hero-art img{display:block;width:100%;aspect-ratio:1;object-fit:contain;transform:rotate(-2deg)}section{padding:72px 0;border-top:1px solid var(--line)}.intro{max-width:760px;color:var(--muted)}.filters{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.filters button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.card{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:24px;overflow:hidden}.art-button{display:block;width:100%;height:auto;border:0;border-radius:0;padding:20px;background:var(--paper)}.art-button img{width:100%;height:220px;object-fit:contain;display:block;transition:transform .25s}.art-button:hover img{transform:translateY(-5px)}figcaption{padding:0 20px 20px;color:var(--muted);font-size:18px;overflow-wrap:anywhere}.sheet{margin-top:30px}.sheet img{width:100%;height:auto;display:block}.sheet figcaption{padding-top:16px}.story{display:grid;grid-template-columns:220px 1fr;gap:45px;padding:48px 0;border-top:1px solid var(--line)}.story:first-child{border-top:0}.story p{margin:0 0 25px;overflow-wrap:anywhere}.story h3{margin:0}.number{font-size:16px;letter-spacing:.15em;color:var(--accent)}.ending{background:var(--soft);padding:45px;border-radius:30px;margin-bottom:60px}.ending blockquote{margin:0}.note{color:var(--muted);font-size:18px}footer{padding:32px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}dialog{width:min(92vw,780px);max-height:92vh;border:1px solid var(--line);border-radius:24px;background:var(--paper);color:var(--ink);padding:24px}dialog::backdrop{background:#000b}dialog img{display:block;width:100%;max-height:65vh;object-fit:contain}dialog .close-row{display:flex;justify-content:flex-end}#viewer-caption{overflow-wrap:anywhere}.empty{grid-column:1/-1}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important;transform:none!important}}@media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.story{grid-template-columns:1fr;gap:20px}.hero{gap:20px}.art-button img{height:210px}}@media(max-width:600px){main{padding:0 20px}nav{padding:8px 12px;gap:4px}.brand{width:calc(100% - 145px)}nav a:not(.brand){font-size:18px;padding:0 10px}.hero{grid-template-columns:1fr;padding:40px 0;gap:35px}.hero-art{max-width:360px;margin:auto;order:2}.gallery{gap:12px}.art-button{padding:10px}.art-button img{height:170px}figcaption{padding:0 12px 15px;font-size:17px}section{padding:48px 0}.ending{padding:25px}button,a.pill{padding:10px 16px}}
+:root {
+ color-scheme: light;
+ --bg: #f8f5eb; --paper: #fffefb; --ink: #302e28; --muted: #625f53;
+ --accent: #436b57; --line: #dedfd2; --soft: #e9eee3; --pink: #fae6e0;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, 'Microsoft JhengHei', sans-serif; font-size: 21px; line-height: 1.9; }
+body.dark { color-scheme: dark; --bg: #202a24; --paper: #2a352e; --ink: #faf7ed; --muted: #d0d5c9; --accent: #b7d8bc; --line: #536456; --soft: #344b3a; --pink: #493c3b; }
+a { color: inherit; }
+button, .pill, summary { font: inherit; }
+button, a.pill { min-height: 56px; padding: 12px 22px; border: 2px solid var(--accent); border-radius: 999px; background: transparent; color: var(--accent); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; line-height: 1.5; }
+button:hover, a.pill:hover { background: var(--soft); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+.skip { position: absolute; top: -150px; }
+.skip:focus { top: 5px; z-index: 10; background: var(--paper); padding: 15px; }
+header { position: sticky; top: 0; z-index: 3; background: var(--paper); box-shadow: 0 3px 18px #25332108; }
+nav { max-width: 1180px; margin: auto; padding: 14px 28px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.brand { margin-right: auto; font-weight: 750; text-decoration: none; }
+.nav-links { display: flex; gap: 24px; align-items: center; }
+.nav-links a { min-height: 56px; display: inline-flex; align-items: center; text-decoration: none; }
+#menu-toggle { display: none; background: var(--accent); color: var(--bg); }
+main { max-width: 1180px; margin: auto; padding: 0 32px; }
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 65px; padding: 80px 0 45px; }
+.eyebrow { color: var(--accent); font-weight: 750; font-size: 18px; letter-spacing: .13em; margin: 0 0 18px; }
+.hero .eyebrow { color: #965467; }
+body.dark .hero .eyebrow { color: #ffc3d2; }
+h1 { font-size: clamp(38px, 4.8vw, 62px); line-height: 1.35; margin: 12px 0 25px; }
+h2 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.45; margin: 0 0 24px; }
+h3 { font-size: 26px; line-height: 1.5; margin: 16px 0; }
+blockquote { margin: 22px 0 32px; font-size: clamp(24px, 2.7vw, 31px); line-height: 1.8; }
+.hero-art { grid-column: 2; grid-row: 1; background: var(--pink); border-radius: 48% 48% 38% 38%; padding: 25px; }
+.hero-art img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
+.hero .pill { background: var(--accent); color: var(--bg); }
+.hero .pill:hover { opacity: .85; }
+section { padding: 70px 0; border-top: 1px solid var(--line); }
+.intro { max-width: 780px; color: var(--muted); margin-bottom: 32px; }
+#works { border: 0; }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 25px; }
+.series { background: var(--paper); border: 1px solid var(--line); padding: 22px; border-radius: 28px; display: flex; flex-direction: column; align-items: stretch; }
+.cover { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; background: var(--bg); padding: 12px; border-radius: 20px; aspect-ratio: 1; }
+.cover img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.series .count { color: var(--muted); font-size: 20px; margin: 0 0 22px; }
+.series button { margin-top: auto; }
+.series.expanded { grid-column: 1 / -1; }
+.series.expanded .cover { width: 230px; max-width: 100%; }
+.series-images { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 25px; }
+.series-images[hidden] { display: none; }
+.card { margin: 0; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: var(--bg); }
+.art-button { width: 100%; display: block; border: 0; border-radius: 0; padding: 12px; }
+.art-button img { width: 100%; height: 200px; display: block; object-fit: contain; transition: transform .2s ease; }
+.art-button:hover img { transform: scale(1.04); }
+figcaption { padding: 4px 14px 18px; font-size: 20px; line-height: 1.65; color: var(--muted); overflow-wrap: anywhere; }
+#reflections { max-width: 940px; margin: auto; }
+.story { margin: 18px 0; border: 1px solid var(--line); border-radius: 22px; background: var(--paper); overflow: hidden; }
+.story summary { display: flex; align-items: center; gap: 18px; list-style: none; cursor: pointer; min-height: 80px; padding: 22px 28px; font-weight: 750; }
+.story summary::-webkit-details-marker { display: none; }
+.story summary::after { content: '+'; margin-left: auto; font-size: 30px; color: var(--accent); }
+.story[open] summary::after { content: '−'; }
+.story[open] summary { background: var(--soft); }
+.story .number { font-size: 17px; color: var(--accent); letter-spacing: .08em; }
+.story-content { padding: 26px 30px 8px; }
+.story p { margin: 0 0 24px; }
+.ending { padding: 45px; text-align: center; background: var(--soft); border: 1px solid var(--line); border-radius: 30px; margin: 25px 0 70px; }
+.ending blockquote { max-width: 780px; margin: auto; font-weight: 700; }
+footer { padding: 30px 0; border-top: 1px solid var(--line); display: flex; gap: 20px; justify-content: space-between; align-items: center; flex-wrap: wrap; font-size: 20px; }
+dialog { width: min(92vw, 780px); max-height: 92vh; overflow: auto; border: 1px solid var(--line); border-radius: 26px; background: var(--paper); color: var(--ink); padding: 24px; }
+dialog::backdrop { background: #15231bd9; }
+dialog .close-row { display: flex; justify-content: flex-end; }
+dialog img { display: block; width: 100%; max-height: 63vh; object-fit: contain; }
+#viewer-caption { overflow-wrap: anywhere; font-size: 20px; }
+@media (max-width: 900px) {
+ .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .hero { gap: 30px; }
+ .series-images { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 650px) {
+ html { scroll-padding-top: 105px; }
+ main { padding: 0 20px; }
+ nav { padding: 10px 15px; gap: 8px; }
+ .brand { font-size: 20px; }
+ #theme { padding: 10px 14px; font-size: 20px; }
+ #menu-toggle { display: inline-flex; padding: 10px 16px; font-size: 20px; }
+ .nav-links { display: none; width: 100%; border-top: 1px solid var(--line); }
+ .nav-links.open { display: flex; justify-content: space-around; gap: 12px; }
+ .hero { grid-template-columns: 1fr; padding: 30px 0 45px; gap: 35px; }
+ .hero-art { grid-column: 1; grid-row: 1; width: 100%; max-width: 420px; margin: auto; }
+ .hero-copy { grid-row: 2; }
+ .hero blockquote { font-size: 25px; }
+ section { padding: 48px 0; }
+ .gallery { gap: 14px; }
+ .series { padding: 13px; border-radius: 24px; }
+ .cover { padding: 6px; gap: 3px; }
+ .series h3 { font-size: 23px; }
+ .series button { padding: 10px 12px; font-size: 20px; }
+ .series-images { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+ .art-button img { height: 160px; }
+ .story summary { padding: 18px; gap: 12px; flex-wrap: wrap; }
+ .story .number { width: 100%; }
+ .story-content { padding: 24px 20px 5px; }
+ .ending { padding: 30px 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+ html { scroll-behavior: auto; }
+ *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#main">跳至主要內容</a>
-<header><nav aria-label="主要導覽"><a class="brand" href="#home">我的貼圖創作</a><button id="theme" type="button" aria-pressed="false">切換深色</button><a href="#works">看作品</a><a href="#reflections">讀心得</a></nav></header>
+<header><nav aria-label="主要導覽"><a class="brand" href="#home">我的貼圖創作</a><button id="theme" type="button" aria-pressed="false">切換深色</button><button id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">選單</button><div class="nav-links" id="nav-links"><a href="#works">看作品</a><a href="#reflections">讀心得</a></div></nav></header>
 <main id="main">
-<div class="hero" id="home"><div><p class="eyebrow">AI LINE 貼圖創作心得</p><h1>學到都是自己的~</h1><blockquote id="hero-quote"></blockquote><a class="pill" href="#works">一起看看我的貼圖</a></div><div class="hero-art"><img src="assets/13_popup%20(1).png" alt="戴眼鏡的女性角色微笑張開雙手" width="480" height="480"></div></div>
-<section id="works" aria-labelledby="works-title"><p class="eyebrow">作品相簿</p><h2 id="works-title">我的 LINE 貼圖</h2><p class="intro">點選圖片，放大欣賞。</p><div class="filters" id="filters" aria-label="作品分類"></div><div class="gallery" id="gallery"></div></section>
+<div class="hero" id="home"><div class="hero-copy"><p class="eyebrow">AI LINE 貼圖創作心得</p><h1>學到都是自己的~</h1><blockquote id="hero-quote"></blockquote><a class="pill" href="#works">一起看看我的貼圖</a></div><div class="hero-art"><img src="assets/13_popup%20(1).png" alt="戴眼鏡的女性角色微笑張開雙手" width="480" height="480"></div></div>
+<section id="works" aria-labelledby="works-title"><p class="eyebrow">作品相簿</p><h2 id="works-title">我的 LINE 貼圖</h2><p class="intro">點選「查看所有圖片」展開作品系列，再點圖片即可放大欣賞。</p><div class="gallery" id="gallery"></div></section>
 <section id="reflections" aria-labelledby="reflection-title"><p class="eyebrow">我的學習記錄</p><h2 id="reflection-title">AI LINE 貼圖創作心得</h2><div id="stories"></div></section>
 <div class="ending"><p class="eyebrow">最大的收穫</p><blockquote id="end-quote"></blockquote></div>
 <footer><span>我的 AI LINE 貼圖創作心得</span><a class="pill" href="#home">回到最上方</a></footer>
@@ -29,13 +135,105 @@ const asset=file=>'assets/'+encodeURIComponent(file);
 document.getElementById('hero-quote').textContent=data.quote;
 document.getElementById('end-quote').textContent=data.quote;
 const stories=document.getElementById('stories');
-for(const section of data.sections){const article=document.createElement('article');article.className='story';const heading=document.createElement('div');const label=document.createElement('p');label.className='number';label.textContent=section.label;const title=document.createElement('h3');title.textContent=section.title;heading.append(label,title);const content=document.createElement('div');for(const text of section.paragraphs){const p=document.createElement('p');p.textContent=text;content.append(p)}article.append(heading,content);stories.append(article)}
+for (const [index, section] of data.sections.entries()) {
+ const details = document.createElement('details');
+ details.className = 'story';
+ details.open = index === 0;
+ const summary = document.createElement('summary');
+ const label = document.createElement('span');
+ label.className = 'number';
+ label.textContent = section.label;
+ const title = document.createElement('span');
+ title.textContent = section.title;
+ summary.append(label, title);
+ const content = document.createElement('div');
+ content.className = 'story-content';
+ for (const text of section.paragraphs) {
+  const paragraph = document.createElement('p');
+  paragraph.textContent = text;
+  content.append(paragraph);
+ }
+ details.append(summary, content);
+ stories.append(details);
+}
 const viewer=document.getElementById('viewer');const viewerImage=document.getElementById('viewer-image');
 function openImage(file,alt){viewerImage.src=asset(file);viewerImage.alt=alt;document.getElementById('viewer-caption').textContent=file;viewer.showModal()}
 document.getElementById('close-viewer').addEventListener('click',()=>viewer.close());
-function renderGallery(category){const gallery=document.getElementById('gallery');gallery.replaceChildren();for(const [file,alt,group] of data.works){if(category!=='全部作品'&&category!==group)continue;const figure=document.createElement('figure');figure.className='card';const button=document.createElement('button');button.type='button';button.className='art-button';button.setAttribute('aria-label','放大圖片，'+alt);const img=document.createElement('img');img.src=asset(file);img.alt=alt;img.loading='lazy';button.append(img);button.addEventListener('click',()=>openImage(file,alt));const caption=document.createElement('figcaption');caption.textContent=file;figure.append(button,caption);gallery.append(figure)}}
-for(const category of ['全部作品','感恩與祝福','高爾夫男孩','高爾夫女孩','人物與貓咪','角色表情','日常心情','祝福時刻']){const button=document.createElement('button');button.type='button';button.textContent=category;button.setAttribute('aria-pressed',String(category==='全部作品'));button.addEventListener('click',()=>{for(const sibling of document.getElementById('filters').children)sibling.setAttribute('aria-pressed',String(sibling===button));renderGallery(category)});document.getElementById('filters').append(button)}
-renderGallery('全部作品');
+const gallery = document.getElementById('gallery');
+const categories = ['角色表情', '日常心情', '祝福時刻', '感恩與祝福', '高爾夫男孩', '高爾夫女孩', '人物與貓咪'];
+for (const [index, category] of categories.entries()) {
+ const works = data.works.filter(work => work[2] === category);
+ if (!works.length) continue;
+ const series = document.createElement('article');
+ series.className = 'series';
+ const cover = document.createElement('div');
+ cover.className = 'cover';
+ cover.setAttribute('aria-hidden', 'true');
+ for (const [file] of works.slice(0, 4)) {
+  const image = document.createElement('img');
+  image.src = asset(file);
+  image.alt = '';
+  image.loading = 'lazy';
+  cover.append(image);
+ }
+ const title = document.createElement('h3');
+ title.textContent = category;
+ const count = document.createElement('p');
+ count.className = 'count';
+ count.textContent = works.length + ' 張作品';
+ const toggle = document.createElement('button');
+ toggle.type = 'button';
+ toggle.textContent = '查看所有圖片';
+ toggle.setAttribute('aria-expanded', 'false');
+ toggle.setAttribute('aria-label', '查看' + category + '的所有圖片');
+ const images = document.createElement('div');
+ images.className = 'series-images';
+ images.id = 'series-' + index;
+ images.hidden = true;
+ toggle.setAttribute('aria-controls', images.id);
+ for (const [file, alt] of works) {
+  const figure = document.createElement('figure');
+  figure.className = 'card';
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'art-button';
+  button.setAttribute('aria-label', '放大圖片，' + alt);
+  const image = document.createElement('img');
+  image.src = asset(file);
+  image.alt = alt;
+  image.loading = 'lazy';
+  button.append(image);
+  button.addEventListener('click', () => openImage(file, alt));
+  const caption = document.createElement('figcaption');
+  caption.textContent = alt;
+  figure.append(button, caption);
+  images.append(figure);
+ }
+ toggle.addEventListener('click', () => {
+  const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+  images.hidden = !expanded;
+  series.classList.toggle('expanded', expanded);
+  toggle.setAttribute('aria-expanded', String(expanded));
+  toggle.textContent = expanded ? '收合圖片' : '查看所有圖片';
+  toggle.setAttribute('aria-label', (expanded ? '收合' : '查看') + category + '的所有圖片');
+  if (!expanded) toggle.focus();
+ });
+ series.append(cover, title, count, toggle, images);
+ gallery.append(series);
+}
+const menu = document.getElementById('menu-toggle');
+const navLinks = document.getElementById('nav-links');
+menu.addEventListener('click', () => {
+ const open = menu.getAttribute('aria-expanded') !== 'true';
+ menu.setAttribute('aria-expanded', String(open));
+ navLinks.classList.toggle('open', open);
+});
+for (const link of navLinks.querySelectorAll('a')) {
+ link.addEventListener('click', () => {
+  menu.setAttribute('aria-expanded', 'false');
+  navLinks.classList.remove('open');
+ });
+}
 const theme=document.getElementById('theme');const preference=matchMedia('(prefers-color-scheme: dark)');let savedTheme=null;try{savedTheme=localStorage.getItem('sticker-theme')}catch{}
 function applyTheme(dark){document.body.classList.toggle('dark',dark);theme.setAttribute('aria-pressed',String(dark));theme.textContent=dark?'切換明亮':'切換深色'}
 applyTheme(savedTheme?savedTheme==='dark':preference.matches);theme.addEventListener('click',()=>{const dark=!document.body.classList.contains('dark');applyTheme(dark);savedTheme=dark?'dark':'light';try{localStorage.setItem('sticker-theme',savedTheme)}catch{}});preference.addEventListener('change',event=>{if(!savedTheme)applyTheme(event.matches)});
